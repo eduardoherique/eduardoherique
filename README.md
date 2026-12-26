@@ -39,6 +39,5 @@ Construir uma carreira na área de tecnologia, especialmente em cibersegurança,
 
 ## Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardohenriquelim@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/eduardohenriquesilvalima/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/henriquekzz_/)
