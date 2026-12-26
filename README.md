@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="WhatsApp Image 2026-12-26 at 19.20.14 (1).jpeg" width="150" alt="Foto de perfil de Eduardo Henrique">
+<img src="" width="150" alt="Foto de perfil de Eduardo Henrique">
 
 # Eduardo Henrique
 
