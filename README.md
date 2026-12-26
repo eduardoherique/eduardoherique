@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/eduardoherique.png" width="150" alt="Foto de perfil de Eduardo Henrique">
+<img src="WhatsApp Image 2026-12-26 at 19.20.14 (1).jpeg" width="150" alt="Foto de perfil de Eduardo Henrique">
 
 # Eduardo Henrique
 
@@ -10,13 +10,13 @@
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
 Olá! Meu nome é Eduardo Henrique e sou estudante. Sou interessado em tecnologia e estou sempre em busca de novos conhecimentos, desafios e oportunidades para colocar minhas habilidades em prática.
 
 Atualmente, estou aprofundando meus conhecimentos em **programação**, **Linux** e **cibersegurança**, buscando aprender na prática e desenvolver minhas habilidades.
 
-## 🎯 Objetivos
+## Objetivos
 
 Construir uma carreira na área de tecnologia, especialmente em cibersegurança, explorando áreas como **Ethical Hacking** e **Penetration Testing**.
 
@@ -29,7 +29,7 @@ Construir uma carreira na área de tecnologia, especialmente em cibersegurança,
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Inteligência Artificial](https://img.shields.io/badge/Inteligência_Artificial-6E40C9?style=for-the-badge)
 
-## 💡 Interesses
+## Interesses
 
 - Cibersegurança
 - Ethical Hacking e Pentest
@@ -37,7 +37,7 @@ Construir uma carreira na área de tecnologia, especialmente em cibersegurança,
 - Sistemas operacionais
 - Tecnologia e inovação
 
-## 📫 Contato
+## Contato
 
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardohenriquelim@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/eduardohenriquesilvalima/)
